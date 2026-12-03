@@ -247,7 +247,7 @@
       "norm_label": "(cx, cy, left, right, top, bottom, column) for a node or group id."
     },
     {
-      "label": "Orthogonal routing: adjacent columns via gutter lanes; same-column     via short",
+      "label": "Orthogonal routing: adjacent columns via gutter lanes; same-column     via shor",
       "file_type": "rationale",
       "source_file": ".claude/skills/architecture-diagram/resources/generate_diagram.py",
       "source_location": "L194",
@@ -255,7 +255,7 @@
       "id": "claude_skills_architecture_diagram_resources_generate_diagram_rationale_194",
       "community": 5,
       "community_name": "generate_diagram.py",
-      "norm_label": "orthogonal routing: adjacent columns via gutter lanes; same-column     via short"
+      "norm_label": "orthogonal routing: adjacent columns via gutter lanes; same-column     via shor"
     },
     {
       "label": "clearance",
@@ -360,7 +360,7 @@
       "norm_label": "get_settings()"
     },
     {
-      "label": "Application settings, read from environment variables.  Every setting has a safe",
+      "label": "Application settings, read from environment variables.  Every setting has a sa",
       "file_type": "rationale",
       "source_file": "backend/src/clearance/config.py",
       "source_location": "L1",
@@ -368,7 +368,7 @@
       "id": "backend_src_clearance_config_rationale_1",
       "community": 0,
       "community_name": "Settings",
-      "norm_label": "application settings, read from environment variables.  every setting has a safe"
+      "norm_label": "application settings, read from environment variables.  every setting has a sa"
     },
     {
       "label": "Where the app is running. Anything else is rejected at startup.",
@@ -382,7 +382,7 @@
       "norm_label": "where the app is running. anything else is rejected at startup."
     },
     {
-      "label": "All configuration in one typed object.      Pydantic checks types when the objec",
+      "label": "All configuration in one typed object.      Pydantic checks types when the obj",
       "file_type": "rationale",
       "source_file": "backend/src/clearance/config.py",
       "source_location": "L23",
@@ -390,10 +390,10 @@
       "id": "backend_src_clearance_config_rationale_23",
       "community": 0,
       "community_name": "Settings",
-      "norm_label": "all configuration in one typed object.      pydantic checks types when the objec"
+      "norm_label": "all configuration in one typed object.      pydantic checks types when the obj"
     },
     {
-      "label": "Build settings from the current environment.      A function (not a module-level",
+      "label": "Build settings from the current environment.      A function (not a module-lev",
       "file_type": "rationale",
       "source_file": "backend/src/clearance/config.py",
       "source_location": "L41",
@@ -401,7 +401,7 @@
       "id": "backend_src_clearance_config_rationale_41",
       "community": 0,
       "community_name": "Settings",
-      "norm_label": "build settings from the current environment.      a function (not a module-level"
+      "norm_label": "build settings from the current environment.      a function (not a module-lev"
     },
     {
       "label": "main.py",
@@ -418,7 +418,7 @@
       "label": "HealthResponse",
       "file_type": "code",
       "source_file": "backend/src/clearance/main.py",
-      "source_location": "L13",
+      "source_location": "L14",
       "_origin": "ast",
       "id": "backend_src_clearance_main_healthresponse",
       "community": 0,
@@ -440,7 +440,7 @@
       "label": "create_app()",
       "file_type": "code",
       "source_file": "backend/src/clearance/main.py",
-      "source_location": "L21",
+      "source_location": "L22",
       "_origin": "ast",
       "id": "backend_src_clearance_main_create_app",
       "community": 0,
@@ -459,7 +459,7 @@
       "norm_label": "fastapi"
     },
     {
-      "label": "FastAPI application entry point.  Run locally with:  uv run uvicorn clearance.ma",
+      "label": "FastAPI application entry point.  Run locally with:  uv run uvicorn clearance.",
       "file_type": "rationale",
       "source_file": "backend/src/clearance/main.py",
       "source_location": "L1",
@@ -467,15 +467,15 @@
       "id": "backend_src_clearance_main_rationale_1",
       "community": 0,
       "community_name": "Settings",
-      "norm_label": "fastapi application entry point.  run locally with:  uv run uvicorn clearance.ma"
+      "norm_label": "fastapi application entry point.  run locally with:  uv run uvicorn clearance."
     },
     {
       "label": "What /health returns. A typed model so the API docs show the exact shape.",
       "file_type": "rationale",
       "source_file": "backend/src/clearance/main.py",
-      "source_location": "L14",
+      "source_location": "L15",
       "_origin": "ast",
-      "id": "backend_src_clearance_main_rationale_14",
+      "id": "backend_src_clearance_main_rationale_15",
       "community": 0,
       "community_name": "Settings",
       "norm_label": "what /health returns. a typed model so the api docs show the exact shape."
@@ -484,9 +484,9 @@
       "label": "Build the app. Tests pass their own settings; production reads the environment.",
       "file_type": "rationale",
       "source_file": "backend/src/clearance/main.py",
-      "source_location": "L22",
+      "source_location": "L23",
       "_origin": "ast",
-      "id": "backend_src_clearance_main_rationale_22",
+      "id": "backend_src_clearance_main_rationale_23",
       "community": 0,
       "community_name": "Settings",
       "norm_label": "build the app. tests pass their own settings; production reads the environment."
@@ -1801,6 +1801,28 @@
       "norm_label": "vite.config.ts"
     },
     {
+      "label": "vite.config.test.ts",
+      "file_type": "concept",
+      "source_file": "frontend/tsconfig.node.json",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "ref_vite_config_test_ts",
+      "community": 4,
+      "community_name": "compilerOptions",
+      "norm_label": "vite.config.test.ts"
+    },
+    {
+      "label": "vite.config.test.ts",
+      "file_type": "code",
+      "source_file": "frontend/vite.config.test.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "frontend_vite_config_test",
+      "community": 34,
+      "community_name": "vite.config.ts",
+      "norm_label": "vite.config.test.ts"
+    },
+    {
       "label": "vite.config.ts",
       "file_type": "code",
       "source_file": "frontend/vite.config.ts",
@@ -2552,7 +2574,7 @@
       "label": "Test it (the same checks CI runs)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L32",
+      "source_location": "L36",
       "_origin": "ast",
       "id": "readme_test_it_the_same_checks_ci_runs",
       "community": 21,
@@ -2563,7 +2585,7 @@
       "label": "Layout",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L39",
+      "source_location": "L43",
       "_origin": "ast",
       "id": "readme_layout",
       "community": 21,
@@ -3264,6 +3286,17 @@
       "norm_label": "`src/app.test.tsx`"
     },
     {
+      "label": "`vite.config.test.ts`",
+      "file_type": "document",
+      "source_file": "docs/learning/test-guide.md",
+      "source_location": "L50",
+      "_origin": "ast",
+      "id": "docs_learning_test_guide_vite_config_test_ts",
+      "community": 19,
+      "community_name": "Backend",
+      "norm_label": "`vite.config.test.ts`"
+    },
+    {
       "label": "01-market-and-competitors.md",
       "file_type": "document",
       "source_file": "docs/research/01-market-and-competitors.md",
@@ -3559,6 +3592,94 @@
       "community": 31,
       "community_name": "README.md",
       "norm_label": "clearance frontend"
+    },
+    {
+      "label": "2026-11-16.md",
+      "file_type": "document",
+      "source_file": "logs/2026-11-16.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "logs_2026_11_16",
+      "community": 36,
+      "community_name": "2026-11-16",
+      "norm_label": "2026-11-16.md"
+    },
+    {
+      "label": "2026-11-16",
+      "file_type": "document",
+      "source_file": "logs/2026-11-16.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "logs_2026_11_16_2026_11_16",
+      "community": 36,
+      "community_name": "2026-11-16",
+      "norm_label": "2026-11-16"
+    },
+    {
+      "label": "Feasibility check and repositioning as a portfolio project",
+      "file_type": "document",
+      "source_file": "logs/2026-11-16.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "logs_2026_11_16_feasibility_check_and_repositioning_as_a_portfolio_project",
+      "community": 36,
+      "community_name": "2026-11-16",
+      "norm_label": "feasibility check and repositioning as a portfolio project"
+    },
+    {
+      "label": "Expanded the plan and chose the stack",
+      "file_type": "document",
+      "source_file": "logs/2026-11-16.md",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "logs_2026_11_16_expanded_the_plan_and_chose_the_stack",
+      "community": 36,
+      "community_name": "2026-11-16",
+      "norm_label": "expanded the plan and chose the stack"
+    },
+    {
+      "label": "Scaffolded the project, tests and CI",
+      "file_type": "document",
+      "source_file": "logs/2026-11-16.md",
+      "source_location": "L44",
+      "_origin": "ast",
+      "id": "logs_2026_11_16_scaffolded_the_project_tests_and_ci",
+      "community": 36,
+      "community_name": "2026-11-16",
+      "norm_label": "scaffolded the project, tests and ci"
+    },
+    {
+      "label": "2026-12-03.md",
+      "file_type": "document",
+      "source_file": "logs/2026-12-03.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "logs_2026_12_03",
+      "community": 37,
+      "community_name": "2026-12-03",
+      "norm_label": "2026-12-03.md"
+    },
+    {
+      "label": "2026-12-03",
+      "file_type": "document",
+      "source_file": "logs/2026-12-03.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "logs_2026_12_03_2026_12_03",
+      "community": 37,
+      "community_name": "2026-12-03",
+      "norm_label": "2026-12-03"
+    },
+    {
+      "label": "Gave Clearance fixed dev ports (5500 frontend, 8500 backend) (#61)",
+      "file_type": "document",
+      "source_file": "logs/2026-12-03.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "logs_2026_12_03_gave_clearance_fixed_dev_ports_5500_frontend_8500_backend_61",
+      "community": 37,
+      "community_name": "2026-12-03",
+      "norm_label": "gave clearance fixed dev ports (5500 frontend, 8500 backend) (#61)"
     },
     {
       "label": "plan.md",
@@ -4142,7 +4263,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "backend/src/clearance/main.py",
-      "source_location": "L10",
+      "source_location": "L11",
       "weight": 1.0,
       "_origin": "ast",
       "source": "backend_src_clearance_main",
@@ -4234,7 +4355,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "backend/src/clearance/main.py",
-      "source_location": "L21",
+      "source_location": "L22",
       "weight": 1.0,
       "_origin": "ast",
       "source": "backend_src_clearance_main_create_app",
@@ -4245,7 +4366,7 @@
       "relation": "uses",
       "confidence": "INFERRED",
       "source_file": "backend/src/clearance/main.py",
-      "source_location": "L10",
+      "source_location": "L11",
       "weight": 0.8,
       "_origin": "ast",
       "source": "backend_src_clearance_main_healthresponse",
@@ -4341,7 +4462,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "backend/src/clearance/main.py",
-      "source_location": "L23",
+      "source_location": "L24",
       "weight": 1.0,
       "_origin": "ast",
       "source": "backend_src_clearance_main_create_app",
@@ -4351,7 +4472,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "backend/src/clearance/main.py",
-      "source_location": "L21",
+      "source_location": "L22",
       "weight": 1.0,
       "_origin": "ast",
       "source": "backend_src_clearance_main",
@@ -4362,7 +4483,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "backend/src/clearance/main.py",
-      "source_location": "L13",
+      "source_location": "L14",
       "weight": 1.0,
       "_origin": "ast",
       "source": "backend_src_clearance_main",
@@ -4374,7 +4495,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "backend/src/clearance/main.py",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
       "source": "backend_src_clearance_main",
@@ -4408,7 +4529,7 @@
       "relation": "inherits",
       "confidence": "EXTRACTED",
       "source_file": "backend/src/clearance/main.py",
-      "source_location": "L13",
+      "source_location": "L14",
       "weight": 1.0,
       "_origin": "ast",
       "source": "backend_src_clearance_main_healthresponse",
@@ -4419,10 +4540,10 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "backend/src/clearance/main.py",
-      "source_location": "L14",
+      "source_location": "L15",
       "weight": 1.0,
       "_origin": "ast",
-      "source": "backend_src_clearance_main_rationale_14",
+      "source": "backend_src_clearance_main_rationale_15",
       "target": "backend_src_clearance_main_healthresponse",
       "confidence_score": 1.0
     },
@@ -4431,7 +4552,7 @@
       "context": "return_type",
       "confidence": "EXTRACTED",
       "source_file": "backend/src/clearance/main.py",
-      "source_location": "L21",
+      "source_location": "L22",
       "weight": 1.0,
       "_origin": "ast",
       "source": "backend_src_clearance_main_create_app",
@@ -4442,10 +4563,10 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "backend/src/clearance/main.py",
-      "source_location": "L22",
+      "source_location": "L23",
       "weight": 1.0,
       "_origin": "ast",
-      "source": "backend_src_clearance_main_rationale_22",
+      "source": "backend_src_clearance_main_rationale_23",
       "target": "backend_src_clearance_main_create_app",
       "confidence_score": 1.0
     },
@@ -5779,7 +5900,31 @@
       "context": "import",
       "_origin": "ast",
       "source": "frontend_tsconfig_node_include",
+      "target": "ref_vite_config_test_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "extends",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/tsconfig.node.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "context": "import",
+      "_origin": "ast",
+      "source": "frontend_tsconfig_node_include",
       "target": "ref_vite_config_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/vite.config.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "frontend_vite_config_test",
+      "target": "frontend_vite_config",
       "confidence_score": 1.0
     },
     {
@@ -6391,7 +6536,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L39",
+      "source_location": "L43",
       "weight": 1.0,
       "_origin": "ast",
       "source": "readme_clearance",
@@ -6424,7 +6569,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
-      "source_location": "L32",
+      "source_location": "L36",
       "weight": 1.0,
       "_origin": "ast",
       "source": "readme_clearance",
@@ -7050,6 +7195,17 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "docs/learning/test-guide.md",
+      "source_location": "L50",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "docs_learning_test_guide_frontend",
+      "target": "docs_learning_test_guide_vite_config_test_ts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "docs/research/01-market-and-competitors.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -7303,6 +7459,72 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "logs/2026-11-16.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "logs_2026_11_16",
+      "target": "logs_2026_11_16_2026_11_16",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "logs/2026-11-16.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "logs_2026_11_16_2026_11_16",
+      "target": "logs_2026_11_16_expanded_the_plan_and_chose_the_stack",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "logs/2026-11-16.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "logs_2026_11_16_2026_11_16",
+      "target": "logs_2026_11_16_feasibility_check_and_repositioning_as_a_portfolio_project",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "logs/2026-11-16.md",
+      "source_location": "L44",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "logs_2026_11_16_2026_11_16",
+      "target": "logs_2026_11_16_scaffolded_the_project_tests_and_ci",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "logs/2026-12-03.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "logs_2026_12_03",
+      "target": "logs_2026_12_03_2026_12_03",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "logs/2026-12-03.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "logs_2026_12_03_2026_12_03",
+      "target": "logs_2026_12_03_gave_clearance_fixed_dev_ports_5500_frontend_8500_backend_61",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "plan.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -7422,5 +7644,6 @@
       "confidence_score": 1.0
     }
   ],
-  "hyperedges": []
+  "hyperedges": [],
+  "built_at_commit": "c6a4cceddac34b21cf9eae0942cd5191c4f8d343"
 }
