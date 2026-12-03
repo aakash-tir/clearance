@@ -19,15 +19,19 @@ M0 scaffold: health endpoint, React shell, CI. Building M1 next.
 ```bash
 cd backend
 uv sync
-uv run uvicorn clearance.main:app --reload     # http://127.0.0.1:8000/health
+uv run uvicorn clearance.main:app --reload --port 8500   # http://127.0.0.1:8500/health
 ```
 
 **Frontend** (Node 20.19+):
 ```bash
 cd frontend
 npm ci
-npm run dev                                    # http://localhost:5173
+npm run dev                                    # http://localhost:5500
 ```
+
+The ports are fixed (8500 backend, 5500 frontend) so Clearance can run next to other
+local apps that use the 8000/5173 defaults. If 5500 is busy, `npm run dev` stops with an
+error instead of picking another port.
 
 ## Test it (the same checks CI runs)
 

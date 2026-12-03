@@ -1,6 +1,7 @@
 """FastAPI application entry point.
 
-Run locally with:  uv run uvicorn clearance.main:app --reload
+Run locally with:  uv run uvicorn clearance.main:app --reload --port 8500
+(Port 8500, not uvicorn's default 8000, which another local app uses.)
 """
 
 from fastapi import FastAPI

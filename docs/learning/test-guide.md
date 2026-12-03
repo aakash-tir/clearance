@@ -46,3 +46,9 @@ backend test.
 |---|---|---|---|
 | `shows the product name as the main heading` | An `<h1>` named "Clearance" is rendered. | App crashes on render, or the heading is lost or misnamed. | `getByRole('heading', { level: 1 })` queries like a screen reader, so it also checks the heading is semantically correct, not just styled text. |
 | `tells the user that answers are limited to what they can access` | The explanation sentence is shown. | The key product promise disappears from the UI. | Case-insensitive regex so small wording changes elsewhere don't break it, but removing the promise does. |
+
+### `vite.config.test.ts`
+
+| Test | What it checks | Bug it would catch | Why written this way |
+|---|---|---|---|
+| `runs on fixed port 5500 and refuses to fall back to another port` | The Vite config sets `server.port` to 5500 and `server.strictPort` to `true`. | Someone removes the port (back to 5173, which another local app owns) or drops `strictPort`, so Vite silently moves to 5501 and the browser opens the wrong app. | Imports the real `vite.config.ts` object instead of starting a server, so it is fast and offline. Checks both fields because either one alone still lets a collision go unnoticed. |

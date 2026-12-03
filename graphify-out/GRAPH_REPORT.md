@@ -1,13 +1,18 @@
-# Graph Report - custom-llms  (2026-11-16)
+# Graph Report - wt-custom-llms  (2026-12-03)
 
 ## Corpus Check
-- 42 files · ~18,487 words
+- 45 files · ~19,614 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 334 nodes · 333 edges · 36 communities (26 shown, 10 thin omitted)
+- 345 nodes · 342 edges · 38 communities (27 shown, 11 thin omitted)
 - Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 10 edges (avg confidence: 0.77)
 - Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `c6a4cced`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - Settings
@@ -43,6 +48,8 @@
 - README.md
 - README.md
 - clearance
+- 2026-11-16
+- 2026-12-03
 
 ## God Nodes (most connected - your core abstractions)
 1. `compilerOptions` - 18 edges
@@ -71,11 +78,11 @@
 ## Import Cycles
 - None detected.
 
-## Communities (36 total, 10 thin omitted)
+## Communities (38 total, 11 thin omitted)
 
 ### Community 0 - "Settings"
 Cohesion: 0.09
-Nodes (31): Environment, get_settings(), Application settings, read from environment variables.  Every setting has a safe, Where the app is running. Anything else is rejected at startup., All configuration in one typed object.      Pydantic checks types when the objec, Build settings from the current environment.      A function (not a module-level, Settings, create_app() (+23 more)
+Nodes (31): Environment, get_settings(), Application settings, read from environment variables.  Every setting has a sa, Where the app is running. Anything else is rejected at startup., All configuration in one typed object.      Pydantic checks types when the obj, Build settings from the current environment.      A function (not a module-lev, Settings, create_app() (+23 more)
 
 ### Community 1 - "The AI side"
 Cohesion: 0.08
@@ -91,7 +98,7 @@ Nodes (23): devDependencies, jsdom, oxlint, @testing-library/jest-dom, @testing-
 
 ### Community 4 - "compilerOptions"
 Cohesion: 0.10
-Nodes (19): compilerOptions, allowImportingTsExtensions, erasableSyntaxOnly, lib, module, moduleDetection, noEmit, noFallthroughCasesInSwitch (+11 more)
+Nodes (20): compilerOptions, allowImportingTsExtensions, erasableSyntaxOnly, lib, module, moduleDetection, noEmit, noFallthroughCasesInSwitch (+12 more)
 
 ### Community 5 - "generate_diagram.py"
 Cohesion: 0.18
@@ -150,8 +157,8 @@ Cohesion: 0.29
 Nodes (6): Backlog (unscheduled), Connectors, Deployment, Identity, Retrieval quality, Security and governance
 
 ### Community 19 - "Backend"
-Cohesion: 0.29
-Nodes (6): Backend, Frontend, `src/App.test.tsx`, Test guide, `tests/test_config.py`, `tests/test_health.py`
+Cohesion: 0.25
+Nodes (7): Backend, Frontend, `src/App.test.tsx`, Test guide, `tests/test_config.py`, `tests/test_health.py`, `vite.config.test.ts`
 
 ### Community 20 - "Why permission-aware RAG (and not fine-tuning)"
 Cohesion: 0.29
@@ -165,22 +172,26 @@ Nodes (5): Clearance, Layout, Run it, Status, Test it (the same checks CI runs)
 Cohesion: 0.40
 Nodes (4): Invariants, Issue → PR → CI workflow (required for all development), The loop, Writing issues
 
+### Community 36 - "2026-11-16"
+Cohesion: 0.40
+Nodes (4): 2026-11-16, Expanded the plan and chose the stack, Feasibility check and repositioning as a portfolio project, Scaffolded the project, tests and CI
+
 ## Knowledge Gaps
-- **192 isolated node(s):** `clearance`, `$schema`, `typescript`, `oxc`, `react/rules-of-hooks` (+187 more)
+- **198 isolated node(s):** `clearance`, `$schema`, `typescript`, `oxc`, `react/rules-of-hooks` (+193 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **10 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **11 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `devDependencies` connect `devDependencies` to `package.json`?**
-  _High betweenness centrality (0.011) - this node is a cross-community bridge._
+  _High betweenness centrality (0.010) - this node is a cross-community bridge._
 - **Why does `Concepts, in plain language` connect `The AI side` to `The security side`?**
   _High betweenness centrality (0.007) - this node is a cross-community bridge._
 - **Are the 7 inferred relationships involving `Settings` (e.g. with `HealthResponse` and `test_defaults_work_with_no_configuration()`) actually correct?**
   _`Settings` has 7 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `clearance`, `$schema`, `typescript` to the rest of the system?**
-  _192 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _198 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Settings` be split into smaller, more focused modules?**
   _Cohesion score 0.08571428571428572 - nodes in this community are weakly interconnected._
 - **Should `The AI side` be split into smaller, more focused modules?**
